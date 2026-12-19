@@ -5,7 +5,9 @@
 // profile/target-profile.md, and save the answers to data/scores.json.
 //
 // Each answer should look like:
-//   { id: "yourator:46477", score: 0-100, why: "...", gap: "...", language: "English" | "Chinese" | "Japanese" | "unclear" }
+//   { id: "yourator:46477", score: 0-100, why: "...", gap: "...",
+//     language: "English" | "Chinese" | "Japanese" | "unclear",
+//     titleEn: "...", locationEn: "...", salaryEn: "..." }   // English translations, so the page can show them
 //
 // Steps (ask Claude Code to help with each one):
 // 1. npm install @anthropic-ai/sdk

@@ -32,7 +32,7 @@ Your tasks, about 6 to 8 hours. Use Claude Code in this folder as your pair; it 
 2. **Get an API key (15 min).** console.anthropic.com, add US$5 to 10 of credit, set a monthly spend limit, create a key, put it in `.env.local` as shown in `.env.example`.
 3. **Build the scorer (3 to 4 h).** Fill in `scripts/score-jobs.ts`; the steps are written at the top of the file. Start with 10 posts.
 4. **Check it against your gut (1 h).** Before you run it, score 10 posts yourself on paper. Then compare. Write down where you and Claude disagree, and why. That is the most useful lesson of the week, and the start of your evals.
-5. **Show scores on the page (1 h).** Read `data/scores.json` in `src/app/page.tsx`, sort by score, show the "why" and "gap" lines.
+5. **Show scores on the page (1 h).** Read `data/scores.json` in `src/app/page.tsx`, sort by score, show the "why" and "gap" lines, and the English title, place and salary under the original.
 6. **Set up alerts (30 min).** Saved searches with email alerts on Cake, 104 and LinkedIn, using the keywords in `src/config/search.ts`. Keep 2 or 3 of the emails for week 2.
 7. **Post 1 (1 h).** Why you're building this, what you did this week, one thing that surprised you.
 
